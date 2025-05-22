@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "945856259397",
+    "firebase_url": "https://fooddelivery-d4156-default-rtdb.firebaseio.com",
+    "project_id": "fooddelivery-d4156",
+    "storage_bucket": "fooddelivery-d4156.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945856259397:android:9e0ef757beacbaa3424a2c",
+        "android_client_info": {
+          "package_name": "com.example.foodorder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcHQ62tQks7MFNpyzkDv7irBRxTjrVyvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945856259397:android:f4dd9db1270df5ac424a2c",
+        "android_client_info": {
+          "package_name": "com.project.foodorder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcHQ62tQks7MFNpyzkDv7irBRxTjrVyvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

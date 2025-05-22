@@ -1,0 +1,2 @@
+D:/My Projects/foodorder/android/app/.cxx/Debug/154j272s/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/My Projects/foodorder/android/app/.cxx/Debug/154j272s/armeabi-v7a/CMakeFiles/rebuild_cache.dir

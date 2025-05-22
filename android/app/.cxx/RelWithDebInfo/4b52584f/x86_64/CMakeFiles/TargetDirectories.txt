@@ -1,0 +1,2 @@
+D:/My Projects/foodorder/android/app/.cxx/RelWithDebInfo/4b52584f/x86_64/CMakeFiles/edit_cache.dir
+D:/My Projects/foodorder/android/app/.cxx/RelWithDebInfo/4b52584f/x86_64/CMakeFiles/rebuild_cache.dir
