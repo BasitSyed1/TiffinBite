@@ -1,0 +1,4 @@
+const String publishableKey =
+    "pk_test_51PhX4EE9rdDmveYd02n0jUlXEjLtH7uf96IOrj5HH1U2raFWvjdATgWSLBjDFyWIfj3DBA0KzGoHT4UYlrOcUkM400h1HAdUs8";
+const String secretKey =
+    "sk_test_51PhX4EE9rdDmveYdE7MsmMUOp4g7UWAYurAr1WpydlqqlUYtuzLQEXcTfc7gBUbsT6rWeQuRRwHRmFQ7m9NmskRn00wAPbQoAS";
